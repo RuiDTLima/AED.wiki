@@ -1,0 +1,1 @@
+Project with three series of exercicies with the purpose of testing the programming skills of several algorithms. They are all in the package series, and the several files correspond to the diferentes series.
